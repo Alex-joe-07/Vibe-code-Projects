@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Test Login</title>
+</head>
+<body>
+    <button onclick="sendLogin()">Send Login</button>
+
+    <script>
+        function sendLogin() {
+            fetch("http://localhost:5000/login", {
+                method: "POST",
+                headers: {
+                    "Content-Type": "application/json"
+                },
+                body: JSON.stringify({
+                    email: "umair@gmail.com",
+                    password: "1234"
+                })
+            })
+            .then(res => res.json())
+            .then(data => console.log(data));
+        }
+    </script>
+</body>
+</html>
