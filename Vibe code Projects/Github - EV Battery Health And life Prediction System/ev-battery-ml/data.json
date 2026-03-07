@@ -1,0 +1,128 @@
+[
+  {
+    "timestamp": "2026-03-03T17:43:40.397391",
+    "input": {
+      "voltage": 3.8,
+      "current": 100,
+      "temperature": 25,
+      "charge_cycles": 2000,
+      "battery_age_months": 48
+    },
+    "prediction": {
+      "state_of_health": 97.26,
+      "classification": "Good",
+      "color": "green",
+      "description": "Battery health is excellent. No action required.",
+      "remaining_useful_life_months": 72
+    },
+    "alert": {
+      "triggered": false,
+      "message": ""
+    }
+  },
+  {
+    "timestamp": "2026-03-03T17:54:55.916107",
+    "input": {
+      "voltage": 3.6,
+      "current": 100,
+      "temperature": 33,
+      "charge_cycles": 2000,
+      "battery_age_months": 48
+    },
+    "prediction": {
+      "state_of_health": 95.47,
+      "classification": "Good",
+      "color": "green",
+      "description": "Battery health is excellent. No action required.",
+      "remaining_useful_life_months": 72
+    },
+    "alert": {
+      "triggered": false,
+      "message": ""
+    }
+  },
+  {
+    "timestamp": "2026-03-03T17:59:48.035083",
+    "input": {
+      "voltage": 4.1,
+      "current": 20,
+      "temperature": 28,
+      "charge_cycles": 150,
+      "battery_age_months": 4
+    },
+    "prediction": {
+      "state_of_health": 99.02,
+      "classification": "Good",
+      "color": "green",
+      "description": "Battery health is excellent. No action required.",
+      "remaining_useful_life_months": 116
+    },
+    "alert": {
+      "triggered": false,
+      "message": ""
+    }
+  },
+  {
+    "timestamp": "2026-03-03T18:01:04.538375",
+    "input": {
+      "voltage": 3.7,
+      "current": 60,
+      "temperature": 35,
+      "charge_cycles": 800,
+      "battery_age_months": 18
+    },
+    "prediction": {
+      "state_of_health": 98.37,
+      "classification": "Good",
+      "color": "green",
+      "description": "Battery health is excellent. No action required.",
+      "remaining_useful_life_months": 102
+    },
+    "alert": {
+      "triggered": false,
+      "message": ""
+    }
+  },
+  {
+    "timestamp": "2026-03-03T18:02:54.187278",
+    "input": {
+      "voltage": 3.3,
+      "current": 120,
+      "temperature": 45,
+      "charge_cycles": 1500,
+      "battery_age_months": 30
+    },
+    "prediction": {
+      "state_of_health": 94.41,
+      "classification": "Good",
+      "color": "green",
+      "description": "Battery health is excellent. No action required.",
+      "remaining_useful_life_months": 90
+    },
+    "alert": {
+      "triggered": false,
+      "message": ""
+    }
+  },
+  {
+    "timestamp": "2026-03-03T18:05:15.474693",
+    "input": {
+      "voltage": 3.0,
+      "current": 150,
+      "temperature": 55,
+      "charge_cycles": 2000,
+      "battery_age_months": 36
+    },
+    "prediction": {
+      "state_of_health": 93.7,
+      "classification": "Good",
+      "color": "green",
+      "description": "Battery health is excellent. No action required.",
+      "remaining_useful_life_months": 84
+    },
+    "alert": {
+      "triggered": false,
+      "message": ""
+    }
+  }
+]
