@@ -1,0 +1,15 @@
+feat(auth): implement basic JWT authentication flow with protected route
+
+* Setup Express server with CORS and JSON middleware
+* Implement login API with input validation
+* Generate JWT token on successful login using jsonwebtoken
+* Add token expiry configuration
+* Store JWT token in browser localStorage after login
+* Create protected `/profile` route requiring Authorization header
+* Verify JWT token using secret key before granting access
+* Handle invalid or expired token errors
+* Add simple login UI (test.html) for authentication testing
+* Implement profile page to test protected API access
+
+This commit establishes the initial authentication flow:
+Login → JWT generation → token storage → protected route verification.

@@ -1,6 +1,10 @@
 const express = require("express");
 const cors = require("cors");
 const jwt = require('jsonwebtoken');
+require('./db')
+const bcrypt = require("bcryptjs")
+const User = require("./models/User")
+
 
 
 const app = express();
@@ -82,6 +86,29 @@ app.get('/profile',(req,res)=>{
         })
     }
 
+})
+
+
+
+
+
+
+
+app.post('/signup',async (req,res)=>{
+    const {email,password} = req.body;
+    const hashedpassword = await bcrypt.hash(password,10)
+    const user = new User({
+        email:email,
+        password:hashedpassword
+    })
+
+    await user.save()
+
+    res.json({
+        
+            message:   ` User created`
+        
+    })
 })
 
 
